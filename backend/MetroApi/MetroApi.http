@@ -1,0 +1,11 @@
+@MetroApi_HostAddress = http://localhost:5124
+
+GET {{MetroApi_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{MetroApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
